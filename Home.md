@@ -40,8 +40,6 @@ La asignación anterior corresponde a los tres bloques funcionales A, B y C util
 
 # Historias de Usuario
 
-El ZIP no incluye el nombre o la redacción formal de las HU. Los códigos sí existen en los archivos de prueba, por lo que se mantienen **sin inventar nombres**.
-
 | HU | Funcionalidad | Comportamiento respaldado por el proyecto | Pruebas |
 |---|---|---|---|
 | `A1.1` | Cuenta y seguridad | Valida correo `@uniandes.edu.co`, rechaza Gmail y normaliza espacios/mayúsculas. | `UT-A1.1-01..03` |
